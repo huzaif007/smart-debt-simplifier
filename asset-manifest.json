@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/smart-debt-simplifier/static/css/main.8c8b4cb2.css",
+    "main.js": "/smart-debt-simplifier/static/js/main.b483cd30.js",
+    "static/js/453.c29afda6.chunk.js": "/smart-debt-simplifier/static/js/453.c29afda6.chunk.js",
+    "index.html": "/smart-debt-simplifier/index.html",
+    "main.8c8b4cb2.css.map": "/smart-debt-simplifier/static/css/main.8c8b4cb2.css.map",
+    "main.b483cd30.js.map": "/smart-debt-simplifier/static/js/main.b483cd30.js.map",
+    "453.c29afda6.chunk.js.map": "/smart-debt-simplifier/static/js/453.c29afda6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8c8b4cb2.css",
+    "static/js/main.b483cd30.js"
+  ]
+}
