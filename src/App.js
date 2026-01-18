@@ -90,13 +90,13 @@ function App() {
         <h3>Add a Transaction</h3>
         <div className="input-group">
           <input 
-            placeholder="Payer (e.g. Alice)" 
+            placeholder="Payer (e.g. Maratib)" 
             value={inputPayer}
             onChange={(e) => setInputPayer(e.target.value)}
           />
           <span> pays </span>
           <input 
-            placeholder="Receiver (e.g. Bob)" 
+            placeholder="Receiver (e.g. Muyeed)" 
             value={inputReceiver}
             onChange={(e) => setInputReceiver(e.target.value)}
           />
