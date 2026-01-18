@@ -1,38 +1,113 @@
-.App {
+/* 1. Global Reset & Font */
+body {
+  background-color: #f0f2f5; /* Light grey background like Facebook/Twitter */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 40px;
+  color: #333;
+}
+
+/* 2. Main Container - Centers everything */
+.container {
+  max-width: 600px; /* Don't let it get too wide on big screens */
+  margin: 0 auto;   /* Auto margins on left/right centers the block */
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+  color: #2c3e50;
+  margin-bottom: 30px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* 3. The "Card" Look - Used by modern apps */
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px; /* Rounded corners */
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1); /* The "Pop" effect */
+  margin-bottom: 25px;
+  text-align: left;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
+h3 {
+  margin-top: 0;
+  border-bottom: 2px solid #f0f2f5;
+  padding-bottom: 10px;
+  color: #555;
+}
+
+/* 4. Input Group - Using FLEXBOX */
+/* This forces the inputs and button to sit in one horizontal line */
+.input-group {
+  display: flex; 
+  gap: 10px;       /* Space between items */
+  flex-wrap: wrap; /* valid on mobile: wrap to next line if no space */
+}
+
+input {
+  flex: 1; /* Grow to fill available space */
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font-size: 1rem;
+}
+
+input:focus {
+  border-color: #007bff; /* Blue border when clicking inside */
+}
+
+/* 5. Buttons */
+button {
+  padding: 12px 20px;
+  background-color: #007bff; /* Primary Blue */
   color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  font-size: 1rem;
+  transition: background 0.2s; /* Smooth color change */
 }
 
-.App-link {
-  color: #61dafb;
+button:hover {
+  background-color: #0056b3; /* Darker blue on hover */
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* The Magic "Simplify" Button */
+.magic-btn {
+  background-color: #28a745; /* Green */
+  width: 100%; /* Full width */
+  padding: 15px;
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 6px rgba(40, 167, 69, 0.3);
+}
+
+.magic-btn:hover {
+  background-color: #218838;
+}
+
+/* 6. Lists & Results */
+ul {
+  list-style: none; /* Remove bullet points */
+  padding: 0;
+}
+
+li {
+  padding: 12px 0;
+  border-bottom: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+}
+
+/* The Final Result Items */
+.result-item {
+  background-color: #d4edda; /* Light Green background */
+  color: #155724; /* Dark Green text */
+  padding: 15px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  font-weight: bold;
+  border: 1px solid #c3e6cb;
 }
